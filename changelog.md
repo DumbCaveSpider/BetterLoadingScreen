@@ -1,3 +1,7 @@
+# v1.0.4
+
+- Ported to Geode v6.0.0
+
 # v1.0.3
 
 - Ported to Geode v5.0.0
