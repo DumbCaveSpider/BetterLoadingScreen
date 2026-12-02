@@ -1,6 +1,7 @@
 # v1.0.4
 
 - Ported to Geode v6.0.0
+- Added custom image spinner on the mod settings
 
 # v1.0.3
 

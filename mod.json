@@ -39,15 +39,44 @@
 			"type": "bool",
 			"default": false
 		},
-		"customEditorLoading": {
-			"name": "Editor Loading Text",
-			"description": "Enable custom loading text when entering or exiting the editor. <cy>This will disable the default loading text.</cy>",
+		"title2": {
+			"name": "Custom Image Options",
+			"type": "title"
+		},
+		"spinnerImage": {
+			"name": "Custom Spinner Image",
+			"description": "Set a custom image for the spinner. <cy>Make sure to use a square image for best results.</c>",
+			"type": "file",
+			"default": {
+				"win": "",
+				"mac": "",
+				"android": ""
+			},
+			"control": {
+				"dialog": "open",
+				"filters": [
+					{
+						"files": ["*.png", "*.jpg", "*.jpeg", "*.gif"],
+						"description": "Image files"
+					}
+				]
+			}
+		},
+		"spinCustomImage": {
+			"name": "Spin Custom Image",
+			"description": "Enable spinning of the custom image. <cy>This will disable the default spinner.</c>",
 			"type": "bool",
 			"default": false
 		},
 		"title1": {
 			"name": "Editor Text Options",
 			"type": "title"
+		},
+		"customEditorLoading": {
+			"name": "Editor Loading Text",
+			"description": "Enable custom loading text when entering or exiting the editor. <cy>This will disable the default loading text.</c>",
+			"type": "bool",
+			"default": false
 		},
 		"exitingEditorString": {
 			"name": "Exiting Text",
